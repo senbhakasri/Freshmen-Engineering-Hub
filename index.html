@@ -1,0 +1,291 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freshman Engineering Study Materials</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+}
+
+header {
+    background: #12345a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #087eaf;
+    padding: 14px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 15px;
+    background: #dceeff;
+}
+
+.hero h2 {
+    color: #12345a;
+    margin-bottom: 12px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.section-title {
+    text-align: center;
+    margin: 30px 0;
+    color: #12345a;
+}
+
+.subjects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.card h3 {
+    color: #087eaf;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.card a {
+    display: inline-block;
+    background: #087eaf;
+    color: white;
+    padding: 9px 14px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.card a:hover {
+    background: #12345a;
+}
+
+.resources {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    line-height: 2;
+}
+
+.resources a {
+    color: #087eaf;
+}
+
+.tips {
+    background: #e5f4e8;
+    padding: 25px;
+    border-radius: 10px;
+    line-height: 2;
+}
+
+footer {
+    background: #12345a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Freshman Engineering Hub</h1>
+    <p>Your Complete First-Year Engineering Study Portal</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#formulas">Formulas</a>
+    <a href="#resources">Resources</a>
+    <a href="#tips">Study Tips</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to Engineering Learning</h2>
+    <p>Learn concepts, explore subjects, revise formulas
+       and improve your engineering knowledge.</p>
+</section>
+
+<div class="container">
+
+    <h2 class="section-title" id="subjects">
+        First Year Engineering Subjects
+    </h2>
+
+    <div class="subjects">
+
+        <div class="card">
+            <h3>Mathematics</h3>
+            <p>Topics: Calculus, Matrices, Differential Equations,
+            Probability and Statistics.</p>
+            <a href="https://openstax.org/subjects/math"
+               target="_blank">Study Mathematics</a>
+        </div>
+
+        <div class="card">
+            <h3>Engineering Physics</h3>
+            <p>Topics: Mechanics, Optics, Waves, Electricity,
+            Magnetism and Modern Physics.</p>
+            <a href="https://www.khanacademy.org/science/physics"
+               target="_blank">Study Physics</a>
+        </div>
+
+        <div class="card">
+            <h3>Engineering Chemistry</h3>
+            <p>Topics: Atomic Structure, Electrochemistry,
+            Corrosion, Polymers and Water Technology.</p>
+            <a href="https://chem.libretexts.org/"
+               target="_blank">Study Chemistry</a>
+        </div>
+
+        <div class="card">
+            <h3>Programming in C</h3>
+            <p>Topics: Variables, Data Types, Loops, Arrays,
+            Functions and Pointers.</p>
+            <a href="https://www.learn-c.org/"
+               target="_blank">Learn C Programming</a>
+        </div>
+
+        <div class="card">
+            <h3>Basic Electrical Engineering</h3>
+            <p>Topics: Circuits, Ohm's Law, Transformers,
+            Motors and Electrical Machines.</p>
+            <a href="https://www.allaboutcircuits.com/"
+               target="_blank">Learn Electrical</a>
+        </div>
+
+        <div class="card">
+            <h3>Engineering Graphics</h3>
+            <p>Topics: Projections, Isometric Views,
+            Orthographic Views and Drawing.</p>
+            <a href="https://nptel.ac.in/"
+               target="_blank">Learn Engineering</a>
+        </div>
+
+    </div>
+
+    <h2 class="section-title" id="formulas">
+        Important Engineering Formulas
+    </h2>
+
+    <div class="card">
+        <h3>Mathematics</h3>
+        <p>Area of Circle = πr²</p>
+        <p>Quadratic Formula = (-b ± √(b² - 4ac)) / 2a</p>
+        <p>Derivative of xⁿ = nxⁿ⁻¹</p>
+
+        <h3>Physics</h3>
+        <p>Force = Mass × Acceleration</p>
+        <p>Velocity = Distance / Time</p>
+        <p>Power = Work / Time</p>
+
+        <h3>Electrical Engineering</h3>
+        <p>Ohm's Law: V = IR</p>
+        <p>Power: P = VI</p>
+        <p>Resistance: R = V / I</p>
+    </div>
+
+    <h2 class="section-title" id="resources">
+        Free Learning Resources
+    </h2>
+
+    <div class="resources">
+        <p>📘 <a href="https://nptel.ac.in/" target="_blank">
+        NPTEL Engineering Courses</a></p>
+
+        <p>📘 <a href="https://ocw.mit.edu/" target="_blank">
+        MIT OpenCourseWare</a></p>
+
+        <p>📘 <a href="https://openstax.org/" target="_blank">
+        OpenStax Free Textbooks</a></p>
+
+        <p>📘 <a href="https://www.khanacademy.org/" target="_blank">
+        Khan Academy</a></p>
+
+        <p>📘 <a href="https://www.geeksforgeeks.org/"
+        target="_blank">Programming Tutorials</a></p>
+    </div>
+
+    <h2 class="section-title" id="tips">
+        Study Tips for Freshmen
+    </h2>
+
+    <div class="tips">
+        <ul>
+            <li>Attend all engineering lectures.</li>
+            <li>Prepare notes for every subject.</li>
+            <li>Practice mathematics problems daily.</li>
+            <li>Learn programming through practical examples.</li>
+            <li>Revise important formulas regularly.</li>
+            <li>Complete assignments before deadlines.</li>
+            <li>Practice previous examination questions.</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Freshman Engineering Hub</p>
+    <p>Learn Today | Innovate Tomorrow</p>
+</footer>
+
+</body>
+</html>
+
